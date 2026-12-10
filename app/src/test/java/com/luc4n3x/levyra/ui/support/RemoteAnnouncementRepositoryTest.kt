@@ -246,9 +246,9 @@ class RemoteAnnouncementRepositoryTest {
     @Test
     fun actionLinksAreRestrictedToOfficialGithubPaths() {
         assertTrue(RemoteAnnouncementRules.isSafeActionUrl(LEVYRA_REPOSITORY_URL))
-        assertTrue(RemoteAnnouncementRules.isSafeActionUrl("https://github.com/LUC4N3X/Levyra-deepsound/releases"))
-        assertFalse(RemoteAnnouncementRules.isSafeActionUrl("http://github.com/LUC4N3X/Levyra-deepsound"))
-        assertFalse(RemoteAnnouncementRules.isSafeActionUrl("https://example.com/LUC4N3X/Levyra-deepsound"))
+        assertTrue(RemoteAnnouncementRules.isSafeActionUrl("https://github.com/rdwnzip/ZipMusic/releases"))
+        assertFalse(RemoteAnnouncementRules.isSafeActionUrl("http://github.com/rdwnzip/ZipMusic"))
+        assertFalse(RemoteAnnouncementRules.isSafeActionUrl("https://example.com/rdwnzip/ZipMusic"))
         assertFalse(RemoteAnnouncementRules.isSafeActionUrl("https://github.com/another-owner/project"))
     }
 

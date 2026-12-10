@@ -174,19 +174,19 @@ val compileAppL10n = registerLevyraL10nCompile(
 )
 
 android {
-    namespace = "com.luc4n3x.levyra"
+    namespace = "com.rdwnzip.zipmusic"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.luc4n3x.levyra"
+        applicationId = "com.rdwnzip.zipmusic"
         minSdk = 26
         targetSdk = 37
         versionCode = levyraVersionCode
         versionName = levyraVersionName
         vectorDrawables.useSupportLibrary = true
         manifestPlaceholders["upstreamUpdatesEnabled"] = (!isFdroidBuild).toString()
-        buildConfigField("String", "UPDATE_REPOSITORY", "\"LUC4N3X/Levyra-deepsound\"")
-        buildConfigField("String", "UPDATE_LATEST_URL", "\"https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases/latest\"")
+        buildConfigField("String", "UPDATE_REPOSITORY", "\"rdwnzip/ZipMusic\"")
+        buildConfigField("String", "UPDATE_LATEST_URL", "\"https://api.github.com/repos/rdwnzip/ZipMusic/releases/latest\"")
         buildConfigField("boolean", "UPSTREAM_UPDATES_ENABLED", (!isFdroidBuild).toString())
         buildConfigField("boolean", "REMOTE_ANNOUNCEMENTS_ENABLED", (!isFdroidBuild).toString())
         buildConfigField("String", "YOUTUBE_INNERTUBE_API_KEY", buildConfigString(youtubeInnertubeApiKey))

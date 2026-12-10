@@ -43,7 +43,7 @@ includeBuild("modules/automix") {
     }
 }
 
-rootProject.name = "Levyra"
+rootProject.name = "ZipMusic"
 include(":app")
 include(":baselineprofile")
 include(":levyra-recognition")
