@@ -62,9 +62,9 @@ class AppUpdateRepository(context: Context) {
 
     internal suspend fun latestInstallable(): InstallableAppUpdate = withContext(Dispatchers.IO) {
         val update = parseLatestRelease(fetchLatestRelease())
-        if (!update.info.isNewer) throw IllegalStateException("No newer Levyra release is available")
+        if (!update.info.isNewer) throw IllegalStateException("No newer ZipMusic release is available")
         if (!update.info.directApk || update.assetDownloadUrl.isBlank()) {
-            throw IllegalStateException("The latest Levyra release has no installable APK")
+            throw IllegalStateException("The latest ZipMusic release has no installable APK")
         }
         update
     }
@@ -86,7 +86,7 @@ class AppUpdateRepository(context: Context) {
             if (response.isRedirect) throw IOException("Update metadata redirect rejected")
             if (!response.isSuccessful) {
                 val message = when (response.code) {
-                    404 -> "Nessuna release pubblicata per LEVYRA"
+                    404 -> "Nessuna release pubblicata per ZIPMUSIC"
                     403 -> "Controllo aggiornamenti temporaneamente limitato"
                     else -> "Controllo aggiornamenti non riuscito (${response.code})"
                 }
@@ -118,7 +118,7 @@ class AppUpdateRepository(context: Context) {
             assetDownloadUrl.ifBlank { releaseUrl }
         }
         val assetName = selected?.name.orEmpty()
-        val releaseTitle = root.optString("name").ifBlank { "LEVYRA $latestVersion" }
+        val releaseTitle = root.optString("name").ifBlank { "ZIPMUSIC $latestVersion" }
         val notes = root.optString("body").trim()
         val current = BuildConfig.VERSION_NAME
         val info = AppUpdateInfo(

@@ -83,7 +83,7 @@ object LevyraThemes {
 
     val levyraAura = cosmic.copy(
         id = LEVYRA_AURA,
-        label = "Levyra Aura",
+        label = "ZipMusic Aura",
         emoji = "✦",
         black = Color(0xFF0F1418),
         ink = Color(0xFF0F1418),

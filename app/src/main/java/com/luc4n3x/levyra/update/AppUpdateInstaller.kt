@@ -186,7 +186,7 @@ internal class AppUpdateInstaller(
         }
 
         val initialUrl = validateLevyraUpdateUrl(update.assetDownloadUrl, initial = true)
-            ?: throw IOException("Invalid Levyra update URL")
+            ?: throw IOException("Invalid ZipMusic update URL")
         downloadToFile(initialUrl, update, partFile) { downloaded, total ->
             onProgress(versionName, downloaded, total)
         }
