@@ -163,7 +163,7 @@ internal fun PlaylistHitOverlay(
             title = preview.hit.title, tracks = preview.tracks, currentId = currentTrack?.id, isPlaying = isPlaying,
             onDismiss = onClose, onPlay = onPlayTrack, onPlayAll = onPlay, onShuffle = onShuffle,
             onTrackActions = onTrackActions, bottomInset = 96.dp,
-            artworkUrl = preview.hit.thumbnailUrl, byline = monoWithoutYoutube(preview.hit.author).ifBlank { "Levyra" }, loading = preview.loading,
+            artworkUrl = preview.hit.thumbnailUrl, byline = monoWithoutYoutube(preview.hit.author).ifBlank { "ZipMusic" }, loading = preview.loading,
             onDownloadAll = onDownload, onLikeAll = onLikeAll,
             failedLabel = LocalLevyraStrings.current.albumTracksUnavailable,
             saveAction = onToggleSave?.let { GlacierSaveAction(isSaved, saveLabel, saveEnabled, it) }

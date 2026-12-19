@@ -183,7 +183,7 @@ private fun DefaultHomeLogoPill(
             Row(horizontalArrangement = Arrangement.spacedBy(DefaultLogoPillActionGap)) {
                 DefaultLogoPillAction(
                     Icons.Rounded.Replay,
-                    "Levyra Rewind",
+                    "ZipMusic Rewind",
                     {
                         onClose()
                         navigation.rewind()
@@ -308,7 +308,7 @@ internal fun DefaultHomeHeaderActions(loading: Boolean, onSettings: () -> Unit) 
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp)
     ) {
-        HeaderToolbarButton(Icons.Rounded.Replay, "Levyra Rewind", navigation.rewind, Modifier.testTag("open-rewind").size(46.dp), container)
+        HeaderToolbarButton(Icons.Rounded.Replay, "ZipMusic Rewind", navigation.rewind, Modifier.testTag("open-rewind").size(46.dp), container)
         HeaderToolbarButton(Icons.Rounded.Settings, strings.settings, onSettings, Modifier.size(46.dp), container, loading)
     }
 }

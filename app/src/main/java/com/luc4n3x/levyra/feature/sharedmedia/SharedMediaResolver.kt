@@ -58,7 +58,7 @@ class SharedMediaResolver(
         if (decoded is LevyraPlaylistDecodeResult.Failure) {
             return SharedMediaPreview(
                 request = request,
-                title = if (italian) "Playlist Levyra non valida" else "Invalid Levyra playlist",
+                title = if (italian) "Playlist Levyra non valida" else "Invalid ZipMusic playlist",
                 subtitle = "",
                 thumbnailUrl = "",
                 tracks = emptyList(),
@@ -67,7 +67,7 @@ class SharedMediaResolver(
         }
         val playlist = (decoded as LevyraPlaylistDecodeResult.Success).playlist
         val tracks = sharedPlaylistTracks(playlist, languageCode)
-        val fallbackTitle = if (italian) "Playlist Levyra" else "Levyra playlist"
+        val fallbackTitle = if (italian) "Playlist Levyra" else "ZipMusic playlist"
         val countLabel = if (italian) "brani" else "songs"
         return SharedMediaPreview(
             request = request,
@@ -187,7 +187,7 @@ class SharedMediaResolver(
             videoUrl = request.url,
             thumbnailUrl = thumbnail,
             largeThumbnailUrl = "https://i.ytimg.com/vi/${request.videoId}/maxresdefault.jpg",
-            source = "Shared with Levyra",
+            source = "Shared with ZipMusic",
             moodTags = setOf("shared", "youtube"),
             energy = 50,
             vocal = 50,

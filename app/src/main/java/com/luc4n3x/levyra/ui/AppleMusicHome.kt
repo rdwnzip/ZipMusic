@@ -146,7 +146,7 @@ internal fun AppleMusicHomeContent(
         AppleMusicHomeTopChrome(statusBarTop, homeRefreshing, homePullState)
         if (levyraChartOpen && data.charts.isNotEmpty()) {
             AppleMusicTrackListScreen(
-                title = data.chartsTitle, curator = "Levyra", caption = data.countryLabel, tracks = data.charts,
+                title = data.chartsTitle, curator = "ZipMusic", caption = data.countryLabel, tracks = data.charts,
                 currentId = data.currentId, bottomInset = homeBottomInset, actions = actions, ranked = true
             ) { levyraChartOpen = false }
         }
@@ -341,7 +341,7 @@ private fun appleMusicLevyraBlocks(
     cardsBlock("levyra-albums", strings.albumsForYou, data.albums.takeIf { data.showAlbums }.orEmpty().map { album ->
         AppleMusicCardModel("album-${album.title}-${album.artist}", album.title, album.artist, album.thumbnailUrl, album.explicit) { actions.openAlbum(album) }
     }, copy.explicit),
-    cardsBlock("levyra-collections", "Levyra", data.collections.map { collection -> collection.toCard(copy.songs, actions) }, copy.explicit),
+    cardsBlock("levyra-collections", "ZipMusic", data.collections.map { collection -> collection.toCard(copy.songs, actions) }, copy.explicit),
     cardsBlock("levyra-artists", strings.trendingArtists, data.artists.takeIf { data.showArtists }.orEmpty().map { artist ->
         AppleMusicCardModel("artist-${artist.browseId.ifBlank { artist.name }}", artist.name, "", artist.thumbnailUrl, circular = true) { actions.openArtist(artist) }
     }, copy.explicit),

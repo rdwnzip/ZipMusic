@@ -756,7 +756,7 @@ private fun ListeningShareEntries(
     onOpenReceipt: () -> Unit
 ) {
     val scheme = MaterialTheme.colorScheme
-    val wrappedTitle = "Levyra Rewind"
+    val wrappedTitle = "ZipMusic Rewind"
     Row(
         modifier = Modifier
             .fillMaxWidth()

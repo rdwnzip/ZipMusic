@@ -51,7 +51,7 @@ import kotlin.math.absoluteValue
 internal fun RewindEntry(modifier: Modifier = Modifier, tint: androidx.compose.ui.graphics.Color = LevyraText) {
     val navigation = LocalMusicExperiences.current
     IconButton(onClick = navigation.rewind, modifier = modifier.testTag("open-rewind")) {
-        Icon(Icons.Rounded.Replay, "Levyra Rewind", tint = tint)
+        Icon(Icons.Rounded.Replay, "ZipMusic Rewind", tint = tint)
     }
 }
 
@@ -86,7 +86,7 @@ internal fun RewindPresentation(state: RewindState, onClose: () -> Unit, onYear:
     Surface(color = style.background, contentColor = style.text, modifier = Modifier.fillMaxSize().testTag("rewind-screen")) {
         Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
             Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text("LEVYRA / REWIND", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Black, modifier = Modifier.weight(1f).padding(start = 12.dp))
+                Text("ZIPMUSIC / REWIND", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Black, modifier = Modifier.weight(1f).padding(start = 12.dp))
                 Box {
                     TextButton(onClick = { yearsVisible = true }, enabled = state.years.isNotEmpty()) {
                         Text(state.year.toString(), color = style.text)
@@ -189,7 +189,7 @@ private fun RewindChapterSheet(chapters: List<RewindChapter>, pager: PagerState,
 }
 
 internal fun rewindChapterLabel(chapter: RewindChapter, strings: LevyraStrings): String = when (chapter) {
-    RewindChapter.Overture -> "Levyra Rewind"
+    RewindChapter.Overture -> "ZipMusic Rewind"
     RewindChapter.Time -> strings.receiptMinutesListened
     RewindChapter.Artists -> strings.topArtistsTitle
     RewindChapter.Tracks -> strings.topTracksTitle

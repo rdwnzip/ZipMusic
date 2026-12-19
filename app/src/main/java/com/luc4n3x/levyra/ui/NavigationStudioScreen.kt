@@ -109,7 +109,7 @@ private val NavStudioCardShape = RoundedCornerShape(24.dp)
 private val NavStudioStageShape = RoundedCornerShape(32.dp)
 
 internal fun navigationStyleName(style: NavStyle): String = when (style) {
-    NavStyle.Original -> "Levyra Original"
+    NavStyle.Original -> "ZipMusic Original"
     NavStyle.SuperExpressive -> "Super Expressive"
     NavStyle.FloatingDock -> "Floating Dock"
     NavStyle.Minimal -> "Minimal"

@@ -665,7 +665,7 @@ private fun MonoHomeTopBar(listener: HomeListener, page: Int, copy: MonoHomeCopy
         ) {
             MonoHomeAvatar(listener)
             Spacer(Modifier.weight(1f))
-            MonoIconKey(Icons.Rounded.Replay, "Levyra Rewind", LocalMusicExperiences.current.rewind)
+            MonoIconKey(Icons.Rounded.Replay, "ZipMusic Rewind", LocalMusicExperiences.current.rewind)
             MonoIconKey(Icons.Rounded.Settings, strings.settings, onOpenSettings)
         }
         LazyRow(

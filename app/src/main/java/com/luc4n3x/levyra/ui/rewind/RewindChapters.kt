@@ -96,13 +96,13 @@ internal fun RewindChapterContent(chapter: RewindChapter, summary: RewindSummary
             RewindChapter.Rhythm -> RewindRhythm(summary, style, locale, number, reveal.value)
             RewindChapter.Timeline -> RewindTimeline(summary, style, locale, number, reveal.value)
             RewindChapter.Poster -> {
-                RewindEyebrow("Levyra Rewind / ${summary.year}", style)
+                RewindEyebrow("ZipMusic Rewind / ${summary.year}", style)
                 Text(strings.wrappedYearInMusic, style = MaterialTheme.typography.displaySmallEmphasized)
                 val content = remember(summary, strings) {
                     val now = System.currentTimeMillis()
                     val zone = ZoneId.systemDefault()
                     ListeningReceiptModel.content(
-                        summary.snapshot, receiptLabels(strings, "Levyra Rewind", summary.year.toString(), locale),
+                        summary.snapshot, receiptLabels(strings, "ZipMusic Rewind", summary.year.toString(), locale),
                         locale, now, zone, ListeningInsightsRanges.year(summary.year, now, zone)
                     )
                 }
