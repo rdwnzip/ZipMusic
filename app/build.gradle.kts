@@ -174,7 +174,7 @@ val compileAppL10n = registerLevyraL10nCompile(
 )
 
 android {
-    namespace = "com.rdwnzip.zipmusic"
+    namespace = "com.luc4n3x.levyra"
     compileSdk = 37
 
     defaultConfig {
