@@ -75,7 +75,7 @@ internal fun YouTubeMusicExploreContent(
         ) {
             item(key = "ytm-explore-bar", contentType = "ytm-bar") {
                 YouTubeMusicTopBar(
-                    title = "Levyra", searchLabel = copy.search, settingsLabel = copy.settings,
+                    title = "ZipMusic", searchLabel = copy.search, settingsLabel = copy.settings,
                     onSearch = actions.openSearch, onSettings = actions.home.openSettings
                 )
             }

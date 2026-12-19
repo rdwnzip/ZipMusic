@@ -103,7 +103,7 @@ internal fun GlacierCollectionScreen(
     onTrackActions: (Track) -> Unit,
     bottomInset: Dp,
     artworkUrl: String = "",
-    byline: String = "Levyra",
+    byline: String = "ZipMusic",
     loading: Boolean = false,
     glow: Color = MonoDesign.accent,
     ranked: Boolean = false,

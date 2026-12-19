@@ -204,7 +204,7 @@ private fun LazyListScope.youTubeMusicHomeHeaders(
         val initial = remember(listener?.name) { listener?.name?.trim()?.let(::homePersonalOrbitInitial) }
         val hasAvatar = listener != null && (initial != null || listener.avatarUrl.isNotBlank() || listener.photoPath.isNotBlank())
         YouTubeMusicTopBar(
-            title = "Levyra", searchLabel = copy.search, settingsLabel = copy.settings,
+            title = "ZipMusic", searchLabel = copy.search, settingsLabel = copy.settings,
             onSearch = actions.openSearch, onSettings = actions.home.openSettings,
             avatar = if (hasAvatar) {
                 { YouTubeMusicBarAvatar(initial.orEmpty(), listener) }

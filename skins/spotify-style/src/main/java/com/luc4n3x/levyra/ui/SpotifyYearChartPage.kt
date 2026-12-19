@@ -82,7 +82,7 @@ internal fun SpotifyYearChartOverlay(
         heroCollapsePx = coverPx,
         showFindBar = false,
         description = copy.chartDescription.format(region),
-        ownerLabel = "Levyra",
+        ownerLabel = "ZipMusic",
         meta = strings.formatTrackCount(tracks.size),
         thumbUrl = cover,
         tracks = tracks,
