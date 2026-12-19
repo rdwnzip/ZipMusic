@@ -154,12 +154,12 @@
     <string name="device_integration_automatic">Managed by the system</string>
     <string name="device_integration_background_detail">Open your phone\'s battery and auto-start settings so the system never stops music in the background.</string>
     <string name="device_integration_background_title">Background playback</string>
-    <string name="device_integration_notifications_off">Notifications are off for Levyra</string>
+    <string name="device_integration_notifications_off">Notifications are off for ZipMusic</string>
     <string name="device_integration_now_bar_detail">Playback in the lock screen Now Bar through MediaSession</string>
     <string name="device_integration_open_notifications">Notification settings</string>
     <string name="device_integration_oplus_lyrics_detail">Timed lyrics for the system media panel</string>
     <string name="device_integration_standard_detail">Notification, lock screen, Bluetooth and Android Auto controls through MediaSession</string>
-    <string name="device_integration_subtitle">Levyra detects your phone and automatically uses the media features its system really offers.</string>
+    <string name="device_integration_subtitle">ZipMusic detects your phone and automatically uses the media features its system really offers.</string>
     <string name="device_integration_super_island_detail">Synced lyrics and progress in the island while music plays</string>
     <string name="device_integration_title">Device integration</string>
     <string name="device_integration_unavailable">Not available on this device</string>
@@ -268,9 +268,9 @@
     <string name="audio_preset_pop">Pop</string>
     <string name="audio_preset_rock">Rock</string>
     <string name="playlist_import_copy_action">Import</string>
-    <string name="playlist_import_copy_body">Paste a playlist link from a supported music service or the contents of a compatible backup. Levyra will identify the tracks and create a playlist in your library.</string>
+    <string name="playlist_import_copy_body">Paste a playlist link from a supported music service or the contents of a compatible backup. ZipMusic will identify the tracks and create a playlist in your library.</string>
     <string name="playlist_import_copy_cancel">Cancel</string>
-    <string name="playlist_import_copy_note">Imported tracks are matched to Levyra\'s catalog for reliable playback.</string>
+    <string name="playlist_import_copy_note">Imported tracks are matched to ZipMusic\'s catalog for reliable playback.</string>
     <string name="playlist_import_copy_placeholder">Paste a link or backup content…</string>
     <string name="playlist_import_copy_subtitle">From supported music services and compatible backups</string>
     <string name="playlist_import_copy_title">Import playlist</string>
@@ -324,14 +324,14 @@
 
     <!-- LastFm -->
     <string name="last_fm_empty">Nothing here yet: listen or love tracks on Last.fm.</string>
-    <string name="last_fm_import">Import into Levyra</string>
+    <string name="last_fm_import">Import into ZipMusic</string>
     <string name="last_fm_kind_loved">Your loved tracks on Last.fm</string>
     <string name="last_fm_kind_site">Your Last.fm playlist</string>
     <string name="last_fm_kind_top">From your Last.fm scrobbles</string>
     <string name="last_fm_loved">Loved tracks</string>
     <string name="last_fm_nothing_to_import">This Last.fm playlist has no tracks to import</string>
     <string name="last_fm_refresh">Refresh</string>
-    <string name="last_fm_subtitle">From your Last.fm profile. Tap one to import it into Levyra.</string>
+    <string name="last_fm_subtitle">From your Last.fm profile. Tap one to import it into ZipMusic.</string>
     <string name="last_fm_title">Your Last.fm playlists</string>
     <string name="last_fm_top_all_time">Most played of all time</string>
     <string name="last_fm_top_month">Most played this month</string>
@@ -357,13 +357,13 @@
 
     <!-- ListenBrainz -->
     <string name="listen_brainz_empty">No playlists yet: keep listening and ListenBrainz will generate them.</string>
-    <string name="listen_brainz_import">Import into Levyra</string>
+    <string name="listen_brainz_import">Import into ZipMusic</string>
     <string name="listen_brainz_kind_created_for">Made for you by ListenBrainz</string>
     <string name="listen_brainz_kind_own">Your ListenBrainz playlist</string>
     <string name="listen_brainz_kind_top">From your ListenBrainz listening</string>
     <string name="listen_brainz_nothing_to_import">This ListenBrainz playlist has no tracks to import</string>
     <string name="listen_brainz_refresh">Refresh</string>
-    <string name="listen_brainz_subtitle">Generated from your listening. Tap one to import it into Levyra.</string>
+    <string name="listen_brainz_subtitle">Generated from your listening. Tap one to import it into ZipMusic.</string>
     <string name="listen_brainz_title">Your ListenBrainz playlists</string>
     <string name="listen_brainz_top_month">Most played this month</string>
     <string name="listen_brainz_top_week">Most played this week</string>
@@ -447,7 +447,7 @@
     <string name="offline_queue_recently_downloaded">Recently downloaded</string>
 
     <!-- OnboardingAppearance -->
-    <string name="onboarding_appearance_body">Choose how Levyra feels. You\'ll see it right away.</string>
+    <string name="onboarding_appearance_body">Choose how ZipMusic feels. You\'ll see it right away.</string>
     <string name="onboarding_appearance_dark">Dark</string>
     <string name="onboarding_appearance_dark_body">Deep and immersive, made for the night</string>
     <string name="onboarding_appearance_footnote">You can change it anytime in Theme Studio.</string>
@@ -474,10 +474,10 @@
     <string name="onboarding_youtube_music_generic_error">Something went wrong while connecting. Try again or continue without an account.</string>
     <string name="onboarding_youtube_music_login">Sign in to YouTube Music</string>
     <string name="onboarding_youtube_music_network_error">Couldn’t reach YouTube Music. Check your connection and try again.</string>
-    <string name="onboarding_youtube_music_optional_body">Levyra works fully without an account. You can connect one later in Settings.</string>
+    <string name="onboarding_youtube_music_optional_body">ZipMusic works fully without an account. You can connect one later in Settings.</string>
     <string name="onboarding_youtube_music_optional_title">Completely optional</string>
     <string name="onboarding_youtube_music_retry">Try again</string>
-    <string name="onboarding_youtube_music_secure_body">You sign in on Google’s page, not in a Levyra form. The session stays encrypted on this device.</string>
+    <string name="onboarding_youtube_music_secure_body">You sign in on Google’s page, not in a ZipMusic form. The session stays encrypted on this device.</string>
     <string name="onboarding_youtube_music_secure_title">Sign in with Google</string>
     <string name="onboarding_youtube_music_sign_in_error">Sign-in wasn’t completed. Try again or continue without an account.</string>
     <string name="onboarding_youtube_music_skip">Continue without an account</string>
@@ -608,7 +608,7 @@
     <string name="personal_collection_values_59">Something went wrong. Try again.</string>
     <string name="personal_collection_values_6">Playlist file</string>
     <string name="personal_collection_values_60">Allow local network access</string>
-    <string name="personal_collection_values_61">Levyra needs this permission to reach servers on your home network.</string>
+    <string name="personal_collection_values_61">ZipMusic needs this permission to reach servers on your home network.</string>
     <string name="personal_collection_values_62">Allow</string>
     <string name="personal_collection_values_7">M3U, M3U8 or JSON stored on this device</string>
     <string name="personal_collection_values_8">Playlist link</string>
@@ -623,11 +623,11 @@
     <!-- PlaybackBuffer -->
     <string name="playback_buffer_after_interruption">Buffer after interruption</string>
     <string name="playback_buffer_automatic">Automatic</string>
-    <string name="playback_buffer_automatic_detail">Uses the same adaptive buffering Levyra normally selects for this device.</string>
+    <string name="playback_buffer_automatic_detail">Uses the same adaptive buffering ZipMusic normally selects for this device.</string>
     <string name="playback_buffer_balanced">Balanced</string>
     <string name="playback_buffer_custom">Custom</string>
     <string name="playback_buffer_custom_detail">Saved now and applied the next time the player starts. Current playback is not interrupted; recovery may temporarily extend the buffer.</string>
-    <string name="playback_buffer_description">Choose how much media Levyra prepares ahead. Larger buffers may handle interruptions better, but can use more memory and delay startup.</string>
+    <string name="playback_buffer_description">Choose how much media ZipMusic prepares ahead. Larger buffers may handle interruptions better, but can use more memory and delay startup.</string>
     <string name="playback_buffer_high">High</string>
     <string name="playback_buffer_maximum">Maximum buffer</string>
     <string name="playback_buffer_minimum">Minimum buffer</string>
@@ -709,17 +709,17 @@
 
     <!-- PlaylistSync -->
     <string name="playlist_sync_auto_sync">Sync automatically</string>
-    <string name="playlist_sync_auto_sync_body">After you edit it and when you open Levyra</string>
+    <string name="playlist_sync_auto_sync_body">After you edit it and when you open ZipMusic</string>
     <string name="playlist_sync_complete">Sync complete</string>
     <string name="playlist_sync_create_new">Create a new playlist</string>
     <string name="playlist_sync_create_new_body">Private, on {name}</string>
     <string name="playlist_sync_error_account">This playlist is synced with a different YouTube Music account.</string>
-    <string name="playlist_sync_error_already_linked">That playlist is already synced with another Levyra playlist.</string>
+    <string name="playlist_sync_error_already_linked">That playlist is already synced with another ZipMusic playlist.</string>
     <string name="playlist_sync_error_missing">The YouTube Music playlist no longer exists. Stop syncing to link another one.</string>
     <string name="playlist_sync_error_network">No connection. Try again later.</string>
     <string name="playlist_sync_error_service">YouTube Music didn\'t accept the request. Try again later.</string>
     <string name="playlist_sync_error_sign_in">Your YouTube Music session expired. Sign in again.</string>
-    <string name="playlist_sync_intro">Keep this playlist the same in Levyra and on YouTube Music. Songs added or removed on one side show up on the other.</string>
+    <string name="playlist_sync_intro">Keep this playlist the same in ZipMusic and on YouTube Music. Songs added or removed on one side show up on the other.</string>
     <string name="playlist_sync_keep_synced">Keep in sync</string>
     <string name="playlist_sync_kept_albums">Songs removed on YouTube Music but kept here as part of albums: {count}</string>
     <string name="playlist_sync_last_synced">Last sync {time}</string>
@@ -741,7 +741,7 @@
     <string name="playlist_sync_title">YouTube Music sync</string>
     <string name="playlist_sync_unlink">Stop syncing</string>
     <string name="playlist_sync_unlink_body">Both playlists stay as they are</string>
-    <string name="playlist_sync_unmatched">Songs with no YouTube Music version, kept only in Levyra: {count}</string>
+    <string name="playlist_sync_unmatched">Songs with no YouTube Music version, kept only in ZipMusic: {count}</string>
     <string name="playlist_sync_up_to_date">Already up to date</string>
     <string name="playlist_sync_waiting">Some removals wait until YouTube Music returns the whole playlist</string>
 
@@ -768,7 +768,7 @@
 
     <!-- PreferLocalAudio -->
     <string name="prefer_local_audio_permission_needed">Allow access to audio files to use local copies</string>
-    <string name="prefer_local_audio_subtitle">Plays the matching song from this device before streaming it. If unsure, Levyra streams.</string>
+    <string name="prefer_local_audio_subtitle">Plays the matching song from this device before streaming it. If unsure, ZipMusic streams.</string>
     <string name="prefer_local_audio_title">Prefer local audio</string>
 
     <!-- PureDirectNative -->
@@ -780,7 +780,7 @@
     <string name="pure_direct_native_declared">Declared</string>
     <string name="pure_direct_native_declared_caps">Declared capabilities</string>
     <string name="pure_direct_native_direct_profile">Direct profile for this format</string>
-    <string name="pure_direct_native_dsp">Levyra DSP</string>
+    <string name="pure_direct_native_dsp">ZipMusic DSP</string>
     <string name="pure_direct_native_dsp_bypassed">Off: equalizer, normalization, AutoMix and speed are bypassed</string>
     <string name="pure_direct_native_fallback">Fallback</string>
     <string name="pure_direct_native_fallback_blocked">Unavailable during casting, video or Gentle Wake</string>
@@ -790,7 +790,7 @@
     <string name="pure_direct_native_float">32-bit float</string>
     <string name="pure_direct_native_hal">Audio HAL</string>
     <string name="pure_direct_native_hal_hidden">Not exposed to apps</string>
-    <string name="pure_direct_native_native_note">Experimental. Android chooses the final path; Levyra shows only what it can confirm.</string>
+    <string name="pure_direct_native_native_note">Experimental. Android chooses the final path; ZipMusic shows only what it can confirm.</string>
     <string name="pure_direct_native_no_output">Connect a USB DAC or wired headphones to use PureDirect.</string>
     <string name="pure_direct_native_no_wired">Connect wired headphones to use PureDirect.</string>
     <string name="pure_direct_native_not_declared">Not declared</string>
@@ -964,7 +964,7 @@
 
     <!-- SearchBrowse -->
     <string name="search_browse_browse_title">Browse</string>
-    <string name="search_browse_levyra_picks">Levyra picks</string>
+    <string name="search_browse_levyra_picks">ZipMusic picks</string>
     <string name="search_browse_moods_and_genres">Moods &amp; genres</string>
     <string name="search_browse_new_releases_detail">The latest albums and singles</string>
 
@@ -1066,9 +1066,9 @@
     <string name="star_thanks_body">Every update takes a lot of time and work. I\'m not asking for money: if you\'d like to say thanks, leave a star on GitHub. If you already have, thank you so much. Happy listening.</string>
     <string name="star_thanks_done">I already did, thanks</string>
     <string name="star_thanks_later">Maybe later</string>
-    <string name="star_thanks_logo_description">Levyra logo</string>
+    <string name="star_thanks_logo_description">ZipMusic logo</string>
     <string name="star_thanks_star">Leave a star</string>
-    <string name="star_thanks_title">Levyra is free</string>
+    <string name="star_thanks_title">ZipMusic is free</string>
 
     <!-- StoryPost -->
     <string name="story_post_values_0">Posts</string>
@@ -1076,7 +1076,7 @@
     <string name="story_post_values_10">Reading files…</string>
     <string name="story_post_values_11">Saving…</string>
     <string name="story_post_values_12">Delete this post?</string>
-    <string name="story_post_values_13">Levyra removes its saved copy. Your original files stay untouched.</string>
+    <string name="story_post_values_13">ZipMusic removes its saved copy. Your original files stay untouched.</string>
     <string name="story_post_values_14">Photo {n} of {total}</string>
     <string name="story_post_values_15">Video file</string>
     <string name="story_post_values_16">Couldn’t import this post</string>
@@ -1086,7 +1086,7 @@
     <string name="story_post_values_2">Import ZIP</string>
     <string name="story_post_values_20">No photos with music, and no video, were found.</string>
     <string name="story_post_values_21">Photos found, but no music file.</string>
-    <string name="story_post_values_22">Levyra couldn’t read these files.</string>
+    <string name="story_post_values_22">ZipMusic couldn’t read these files.</string>
     <string name="story_post_values_23">Not enough free space.</string>
     <string name="story_post_values_3">Bring back saved posts: a folder or ZIP with photos, a caption and their music, or a video.</string>
     <string name="story_post_values_4">Post preview</string>
@@ -1114,14 +1114,14 @@
     <string name="support_reports">Crash reports</string>
     <string name="support_reports_subtitle">Review, share or delete reports saved on this device</string>
     <string name="support_share">Share logs</string>
-    <string name="support_unexpected_close">Levyra closed unexpectedly. We prepared a report that can help resolve the problem.</string>
+    <string name="support_unexpected_close">ZipMusic closed unexpectedly. We prepared a report that can help resolve the problem.</string>
 
     <!-- SupportDonation -->
-    <string name="support_donation_body">Levyra is built by one developer, without ads or tracking. If it makes your music better, a small donation helps keep it going.</string>
+    <string name="support_donation_body">ZipMusic is built by one developer, without ads or tracking. If it makes your music better, a small donation helps keep it going.</string>
     <string name="support_donation_one_time">One-time donation</string>
     <string name="support_donation_recurring">Monthly or one-time</string>
     <string name="support_donation_subtitle">Free, no ads, no tracking. A donation keeps it that way.</string>
-    <string name="support_donation_title">Support Levyra</string>
+    <string name="support_donation_title">Support ZipMusic</string>
 
     <!-- SystemPlayer -->
     <string name="system_player_available_outputs">AVAILABLE OUTPUTS</string>
@@ -1135,7 +1135,7 @@
     <string name="system_player_no_outputs">No outputs available</string>
     <string name="system_player_open_system_output">Open system output picker</string>
     <string name="system_player_output_change_failed">Could not change output</string>
-    <string name="system_player_output_subtitle">The real audio path Levyra is using</string>
+    <string name="system_player_output_subtitle">The real audio path ZipMusic is using</string>
     <string name="system_player_output_title">Audio output</string>
     <string name="system_player_release_from">From</string>
     <string name="system_player_release_highlights">Key changes</string>
@@ -1179,7 +1179,7 @@
     <string name="technical_audio_info_container">Container</string>
     <string name="technical_audio_info_delivery">Delivery</string>
     <string name="technical_audio_info_engine">Engine</string>
-    <string name="technical_audio_info_enhanced_audio">LEVYRA ENHANCED AUDIO</string>
+    <string name="technical_audio_info_enhanced_audio">ZIPMUSIC ENHANCED AUDIO</string>
     <string name="technical_audio_info_equalizer">Equalizer</string>
     <string name="technical_audio_info_fallback">Fallback</string>
     <string name="technical_audio_info_limiter">Limiter</string>
@@ -1277,10 +1277,10 @@
     <string name="vault_sync_file_restore">Restore from sync file</string>
     <string name="vault_sync_file_restore_subtitle">Checks the file before replacing your data</string>
     <string name="vault_sync_file_section">Other devices</string>
-    <string name="vault_sync_file_steps">1. Create the sync file and choose Google Drive in the picker.\n2. Levyra updates it after every backup.\n3. On your other device tap “Use an existing sync file” and restore.</string>
+    <string name="vault_sync_file_steps">1. Create the sync file and choose Google Drive in the picker.\n2. ZipMusic updates it after every backup.\n3. On your other device tap “Use an existing sync file” and restore.</string>
     <string name="vault_sync_file_title">Sync file (Google Drive)</string>
     <string name="vault_sync_file_unlink">Unlink</string>
-    <string name="vault_sync_file_unlink_subtitle">Levyra stops updating it; the file stays in the cloud</string>
+    <string name="vault_sync_file_unlink_subtitle">ZipMusic stops updating it; the file stays in the cloud</string>
     <string name="vault_sync_file_update_done">Sync file updated</string>
     <string name="vault_sync_file_update_failed">Couldn’t update the sync file</string>
     <string name="vault_sync_file_update_now">Update now</string>
@@ -1297,7 +1297,7 @@
     <string name="playlist_import_failure_file_malformed">The file could not be read. Check that it is a valid playlist export.</string>
     <string name="playlist_import_failure_invalid_input">The link or backup is not recognized. Check it and try again.</string>
     <string name="playlist_import_failure_network">A network error occurred while importing. Check your connection and try again.</string>
-    <string name="playlist_import_failure_no_matches">No compatible tracks could be matched in the Levyra catalog.</string>
+    <string name="playlist_import_failure_no_matches">No compatible tracks could be matched in the ZipMusic catalog.</string>
     <string name="playlist_import_failure_no_usable_tracks">No tracks were found in this playlist.</string>
     <string name="playlist_import_failure_not_a_playlist">This link points to a song, album or artist, not a playlist.</string>
     <string name="playlist_import_failure_not_available">This playlist cannot be read. Make sure it is public and accessible.</string>
@@ -1314,14 +1314,14 @@
     <!-- PlaylistImportHub -->
     <string name="playlist_import_hub_title">Import playlist</string>
     <string name="playlist_import_hub_hero_title">Import your playlist</string>
-    <string name="playlist_import_hub_hero_subtitle">Paste a link or pick a file. Levyra recognizes the service, finds each recording and lets you check anything uncertain before saving.</string>
+    <string name="playlist_import_hub_hero_subtitle">Paste a link or pick a file. ZipMusic recognizes the service, finds each recording and lets you check anything uncertain before saving.</string>
     <string name="playlist_import_hub_input_placeholder">Paste a playlist link</string>
     <string name="playlist_import_hub_paste">Paste</string>
     <string name="playlist_import_hub_choose_file">Choose file</string>
     <string name="playlist_import_hub_start">Read playlist</string>
     <string name="playlist_import_hub_detected">{source} detected</string>
     <string name="playlist_import_hub_supported_title">Works with</string>
-    <string name="playlist_import_hub_share_hint">Tip: in Spotify, YouTube Music or your browser, tap Share and choose Levyra.</string>
+    <string name="playlist_import_hub_share_hint">Tip: in Spotify, YouTube Music or your browser, tap Share and choose ZipMusic.</string>
     <string name="playlist_import_hub_unsupported_note">TIDAL, SoundCloud and Amazon Music need an account to read playlists. Export them to CSV and import the file.</string>
     <string name="playlist_import_hub_resume_title">Resume playlist import</string>
     <string name="playlist_import_hub_resume">Resume</string>
@@ -1418,7 +1418,7 @@
     <string name="playlist_import_hub_retry">Try again</string>
     <string name="playlist_import_hub_back">Back</string>
     <string name="playlist_import_hub_f_unsupported">This service cannot be read without an account. Export the playlist to a file and import it here.</string>
-    <string name="playlist_import_hub_f_auth">{source} requires an account to read playlists. Levyra never asks for it: export the playlist to CSV and import the file.</string>
+    <string name="playlist_import_hub_f_auth">{source} requires an account to read playlists. ZipMusic never asks for it: export the playlist to CSV and import the file.</string>
     <string name="playlist_import_hub_f_not_playlist">This link points to a song, album or artist, not a playlist.</string>
     <string name="playlist_import_hub_f_rate_limited">The service is limiting requests. Wait a moment and try again.</string>
     <string name="playlist_import_hub_f_malformed">The file could not be read. Check that it is a valid playlist export.</string>
